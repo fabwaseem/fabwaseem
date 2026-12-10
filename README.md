@@ -29,7 +29,7 @@ TypeScript · React · Next.js · Node.js · NestJS · Python · PostgreSQL · M
 <table>
 <tr>
 <td colspan="2" valign="top">
-<a href="https://github.com/fabwaseem/flowkvm"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1600/v1796882434/fabwaseem/projects/lenaia04gz0aux2oz4sj.jpg" alt="FlowKVM website: One keyboard. Every computer." width="100%" /></a>
+<a href="https://github.com/fabwaseem/flowkvm"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1600/fabwaseem/projects/y9vpcsqleijtjr2pwmxl.jpg" alt="FlowKVM website: One keyboard. Every computer." width="100%" /></a>
 <h3><a href="https://github.com/fabwaseem/flowkvm">FlowKVM</a> <sub>New</sub></h3>
 <p>One keyboard and mouse for all your PCs and Macs. Move the pointer off the edge of the screen and keep working on the next computer, with the clipboard and files following it. A Rust engine sends input over mutually authenticated TLS 1.3, with no account and no cloud.</p>
 <p><sub>Rust · Tauri · React · Windows, macOS, Linux · MIT</sub><br /><sub><a href="https://flowkvm.fabwaseem.com">Website</a> · <a href="https://github.com/fabwaseem/flowkvm/releases/latest">Download</a> · <a href="https://fabwaseem.com/blog/flowkvm-open-source-software-kvm">How I built it</a></sub></p>
