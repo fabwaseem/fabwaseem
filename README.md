@@ -28,6 +28,14 @@ TypeScript · React · Next.js · Node.js · NestJS · Python · PostgreSQL · M
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/fabwaseem/flowkvm"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1600/v1796882434/fabwaseem/projects/lenaia04gz0aux2oz4sj.jpg" alt="FlowKVM website: One keyboard. Every computer." width="100%" /></a>
+<h3><a href="https://github.com/fabwaseem/flowkvm">FlowKVM</a> <sub>New</sub></h3>
+<p>One keyboard and mouse for all your PCs and Macs. Move the pointer off the edge of the screen and keep working on the next computer, with the clipboard and files following it. A Rust engine sends input over mutually authenticated TLS 1.3, with no account and no cloud.</p>
+<p><sub>Rust · Tauri · React · Windows, macOS, Linux · MIT</sub><br /><sub><a href="https://flowkvm.fabwaseem.com">Website</a> · <a href="https://github.com/fabwaseem/flowkvm/releases/latest">Download</a> · <a href="https://fabwaseem.com/blog/flowkvm-open-source-software-kvm">How I built it</a></sub></p>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/fabwaseem/firevoice"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_800/v1794477102/fabwaseem/projects/eauqa5mel6jf0xbcrvpa.jpg" alt="FireVoice" width="100%" /></a>
 <h3><a href="https://github.com/fabwaseem/firevoice">FireVoice</a></h3>
@@ -124,11 +132,11 @@ More at [fabwaseem.com/projects](https://fabwaseem.com/projects).
 
 ## Recent writing
 
+- [FlowKVM: how I built an open-source software KVM in Rust](https://fabwaseem.com/blog/flowkvm-open-source-software-kvm)
 - [Zod vs Valibot vs ArkType for MCP tool schemas](https://fabwaseem.com/blog/zod-vs-valibot-vs-arktype)
 - [NestJS Rate Limiting: In-Memory vs Redis vs Postgres](https://fabwaseem.com/blog/nestjs-rate-limiting-redis-vs-postgres)
 - [Hono vs Express vs Fastify (and NestJS), benchmarked on Node and Bun](https://fabwaseem.com/blog/hono-vs-express)
 - [How to build an MCP server in NestJS](https://fabwaseem.com/blog/nestjs-mcp-server)
-- [Vitest vs Jest vs node:test in 2026](https://fabwaseem.com/blog/vitest-vs-jest-vs-node-test)
 
 All posts at [fabwaseem.com/blog](https://fabwaseem.com/blog).
 
