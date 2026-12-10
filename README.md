@@ -30,7 +30,7 @@ TypeScript · React · Next.js · Node.js · NestJS · Python · PostgreSQL · M
 
 ## Open source
 
-<a href="https://github.com/fabwaseem/flowkvm"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1800/v1796885864/fabwaseem/projects/yfldofkpkvfdgmghy3wn.jpg" alt="FlowKVM website in a browser window: One keyboard. Every computer." width="100%" /></a>
+<a href="https://github.com/fabwaseem/flowkvm"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1800/v1796886533/fabwaseem/projects/juf1j0exwngoieszbp1h.jpg" alt="FlowKVM website in a browser window: One keyboard. Every computer." width="100%" /></a>
 
 <h3 align="center"><a href="https://github.com/fabwaseem/flowkvm">FlowKVM</a> &nbsp;<sub><code>New</code></sub></h3>
 
@@ -41,13 +41,13 @@ TypeScript · React · Next.js · Node.js · NestJS · Python · PostgreSQL · M
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/fabwaseem/firevoice"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1000/v1796885868/fabwaseem/projects/g0o2jvcdlzsbch01je06.jpg" alt="FireVoice website in a browser window" width="100%" /></a>
+<a href="https://github.com/fabwaseem/firevoice"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1000/v1796886538/fabwaseem/projects/wdaidgrcpeawxqb6hxif.jpg" alt="FireVoice website in a browser window" width="100%" /></a>
 <h3><a href="https://github.com/fabwaseem/firevoice">FireVoice</a></h3>
 <p>Text-to-speech, voice cloning and dictation that run locally on your own GPU. Nothing is uploaded.</p>
 <p><sub><code>Tauri</code> <code>React</code> <code>Python</code> <code>MIT</code></sub><br /><sub><a href="https://firevoice.fabwaseem.com">Website</a> &nbsp;·&nbsp; <a href="https://github.com/fabwaseem/firevoice/releases/latest">Releases</a></sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/fabwaseem/benchline"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1000/v1796885874/fabwaseem/projects/wdurz34hm6h2ndrct4ku.jpg" alt="Benchline website in a browser window" width="100%" /></a>
+<a href="https://github.com/fabwaseem/benchline"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1000/v1796886541/fabwaseem/projects/xagzrv4jcqc9rbq5gu75.jpg" alt="Benchline website in a browser window" width="100%" /></a>
 <h3><a href="https://github.com/fabwaseem/benchline">Benchline</a></h3>
 <p>Free developer tools for JSON, PDF, images, JWT, DNS and llms.txt, also served as an MCP server for AI agents.</p>
 <p><sub><code>Next.js</code> <code>TypeScript</code> <code>MCP</code> <code>MIT</code></sub><br /><sub><a href="https://benchline.fabwaseem.com">Website</a> &nbsp;·&nbsp; <a href="https://benchline.fabwaseem.com/mcp">MCP endpoint</a> &nbsp;·&nbsp; <a href="https://glama.ai/mcp/servers/fabwaseem/benchline">Glama</a></sub></p>
@@ -55,13 +55,13 @@ TypeScript · React · Next.js · Node.js · NestJS · Python · PostgreSQL · M
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/fabwaseem/kineticons"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1000/v1796885926/fabwaseem/projects/klqhoi4xf47lmkk30kxd.jpg" alt="Kineticons website in a browser window" width="100%" /></a>
+<a href="https://github.com/fabwaseem/kineticons"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1000/v1796886570/fabwaseem/projects/hkzb6yy2v5fwdivr4u9b.jpg" alt="Kineticons website in a browser window" width="100%" /></a>
 <h3><a href="https://github.com/fabwaseem/kineticons">Kineticons</a></h3>
 <p>2,000+ animated icons for React, Vue, Svelte and HTML, in outline, duotone and filled styles.</p>
 <p><sub><code>React</code> <code>Vue</code> <code>Svelte</code> <code>CSS</code></sub><br /><sub><a href="https://kineticons.fabwaseem.com">Website</a> &nbsp;·&nbsp; <a href="https://www.npmjs.com/package/kineticons">npm</a></sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/fabwaseem/agent-rules"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1000/v1796885918/fabwaseem/projects/tw00hq2ttibiu9eqyoby.jpg" alt="agent-rules CLI rendering rules for every agent" width="100%" /></a>
+<a href="https://github.com/fabwaseem/agent-rules"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1000/v1796886566/fabwaseem/projects/g6j8t8zs8vuxre9z4drs.jpg" alt="agent-rules CLI rendering rules for every agent" width="100%" /></a>
 <h3><a href="https://github.com/fabwaseem/agent-rules">agent-rules</a></h3>
 <p>Rule packs for Cursor, Claude Code and AGENTS.md to ship Next.js and NestJS work faster.</p>
 <p><sub><code>AGENTS.md</code> <code>Claude Code</code> <code>Cursor</code></sub><br /><sub><a href="https://github.com/hashgraph-online/awesome-ai-plugins">awesome-ai-plugins</a> &nbsp;·&nbsp; <a href="https://hol.org/registry/plugins">HOL Registry</a></sub></p>
@@ -69,13 +69,13 @@ TypeScript · React · Next.js · Node.js · NestJS · Python · PostgreSQL · M
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/fabwaseem/forgekit"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1000/v1796885891/fabwaseem/projects/xigygx5j23v493fzq3w9.jpg" alt="Forgekit app in a browser window" width="100%" /></a>
+<a href="https://github.com/fabwaseem/forgekit"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1000/v1796886550/fabwaseem/projects/f2eadinvevyieecs8uen.jpg" alt="Forgekit app in a browser window" width="100%" /></a>
 <h3><a href="https://github.com/fabwaseem/forgekit">Forgekit</a></h3>
 <p>Next.js AI starter with streaming chat, tool calling and RAG on pgvector.</p>
 <p><sub><code>Next.js</code> <code>pgvector</code> <code>Drizzle</code></sub><br /><sub><a href="https://github.com/fabwaseem/forgekit">Repository</a></sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/fabwaseem/lumina"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1000/v1796885906/fabwaseem/projects/oyxe9eyzalcrntgtwucm.jpg" alt="Lumina desktop gallery" width="100%" /></a>
+<a href="https://github.com/fabwaseem/lumina"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1000/v1796886560/fabwaseem/projects/wf0bnvez95hfi8cbomaw.jpg" alt="Lumina desktop gallery" width="100%" /></a>
 <h3><a href="https://github.com/fabwaseem/lumina">Lumina</a></h3>
 <p>Desktop gallery for CivitAI images that sends prompts straight into a local ComfyUI.</p>
 <p><sub><code>Electron</code> <code>React</code></sub><br /><sub><a href="https://github.com/fabwaseem/lumina/releases/latest">Releases</a></sub></p>
@@ -83,13 +83,13 @@ TypeScript · React · Next.js · Node.js · NestJS · Python · PostgreSQL · M
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/fabwaseem/ComfyUI-Civitai-Gallery-Explorer"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1000/v1796885885/fabwaseem/projects/nlckclhduoxth4cqr6vz.jpg" alt="Civitai Gallery Explorer node inside ComfyUI" width="100%" /></a>
+<a href="https://github.com/fabwaseem/ComfyUI-Civitai-Gallery-Explorer"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1000/v1796886548/fabwaseem/projects/cpivxxgbmmmzjxxn47sh.jpg" alt="Civitai Gallery Explorer node inside ComfyUI" width="100%" /></a>
 <h3><a href="https://github.com/fabwaseem/ComfyUI-Civitai-Gallery-Explorer">Civitai Gallery Explorer</a></h3>
 <p>Browse the Civitai gallery inside ComfyUI and drop prompt, preview and LoRA metadata into the graph.</p>
 <p><sub><code>ComfyUI</code> <code>Python</code></sub><br /><sub><a href="https://registry.comfy.org/nodes/civitai-gallery-explorer">Comfy Registry</a></sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/fabwaseem/nextjs-portfolio-website"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1000/v1796885903/fabwaseem/projects/kwidcso0r4iocz7ryb3q.jpg" alt="Foliora portfolio template" width="100%" /></a>
+<a href="https://github.com/fabwaseem/nextjs-portfolio-website"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1000/v1796886559/fabwaseem/projects/vyfvn8r9iyg8bnuspgtb.jpg" alt="Foliora portfolio template" width="100%" /></a>
 <h3><a href="https://github.com/fabwaseem/nextjs-portfolio-website">Foliora</a></h3>
 <p>Portfolio and blog platform with an admin dashboard, 200+ themes and PostgreSQL via Prisma.</p>
 <p><sub><code>Next.js</code> <code>Prisma</code> <code>PostgreSQL</code></sub><br /><sub><a href="https://fabwaseem.vercel.app">Demo</a> &nbsp;·&nbsp; <a href="https://github.com/fabwaseem/nextjs-portfolio-website">Repository</a></sub></p>
@@ -104,13 +104,13 @@ TypeScript · React · Next.js · Node.js · NestJS · Python · PostgreSQL · M
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://reelspan.com"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1000/v1796885871/fabwaseem/projects/mvpezmsuseoo6acwjmlq.jpg" alt="Reelspan website in a browser window" width="100%" /></a>
+<a href="https://reelspan.com"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1000/v1796886539/fabwaseem/projects/cug9lg8a4ialkuppx4gr.jpg" alt="Reelspan website in a browser window" width="100%" /></a>
 <h3><a href="https://reelspan.com">Reelspan</a></h3>
 <p>A social publishing API and dashboard that posts one video, photo set or text post to YouTube, TikTok, Instagram, X, LinkedIn and more at once.</p>
 <p><sub><code>Next.js</code> <code>Hono</code> <code>PostgreSQL</code></sub><br /><sub><a href="https://reelspan.com">reelspan.com</a></sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://fabwaseem.com/projects/banowi-agent"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1000/v1796885910/fabwaseem/projects/uhh9cotffsqzg35rgfj1.jpg" alt="Banowi AI sales agent website" width="100%" /></a>
+<a href="https://fabwaseem.com/projects/banowi-agent"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1000/v1796886562/fabwaseem/projects/czzmcslqsmd4ktlqrpdi.jpg" alt="Banowi AI sales agent website" width="100%" /></a>
 <h3><a href="https://fabwaseem.com/projects/banowi-agent">Banowi Agent</a></h3>
 <p>An AI sales and support agent for Shopify stores on WhatsApp: answers from the live catalogue, places and tracks orders in the chat.</p>
 <p><sub><code>AI agents</code> <code>WhatsApp API</code> <code>Shopify</code></sub><br /><sub><a href="https://fabwaseem.com/projects/banowi-agent">Project page</a></sub></p>
@@ -118,13 +118,13 @@ TypeScript · React · Next.js · Node.js · NestJS · Python · PostgreSQL · M
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://sonora-olive.vercel.app"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1000/v1796885882/fabwaseem/projects/rrpshlviwpyi8gggpjat.jpg" alt="Sonora website in a browser window" width="100%" /></a>
+<a href="https://sonora-olive.vercel.app"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1000/v1796886546/fabwaseem/projects/enr47xscdtulnnouw94v.jpg" alt="Sonora website in a browser window" width="100%" /></a>
 <h3><a href="https://sonora-olive.vercel.app">Sonora</a></h3>
 <p>A private, offline speech studio for Windows: text-to-speech, transcription and voice dictation that never leave your PC.</p>
 <p><sub><code>Windows</code> <code>Tauri</code> <code>Python</code></sub><br /><sub><a href="https://sonora-olive.vercel.app">Website</a> &nbsp;·&nbsp; <a href="https://fabwaseem.com/projects/sonora">Project page</a></sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://snipshot-alpha.vercel.app"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1000/v1796885879/fabwaseem/projects/wkrswm35buxyanlxkjkd.jpg" alt="Snipshot website in a browser window" width="100%" /></a>
+<a href="https://snipshot-alpha.vercel.app"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1000/v1796886544/fabwaseem/projects/idl2tgkjcpyimfzsjwlm.jpg" alt="Snipshot website in a browser window" width="100%" /></a>
 <h3><a href="https://snipshot-alpha.vercel.app">Snipshot</a></h3>
 <p>A fast screenshot studio for Windows: capture, frame in a mockup, annotate and export, all on your machine.</p>
 <p><sub><code>Windows</code> <code>Tauri</code> <code>React</code></sub><br /><sub><a href="https://snipshot-alpha.vercel.app">Website</a> &nbsp;·&nbsp; <a href="https://fabwaseem.com/projects/snipshot">Project page</a></sub></p>
@@ -132,13 +132,13 @@ TypeScript · React · Next.js · Node.js · NestJS · Python · PostgreSQL · M
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://cladly.vercel.app"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1000/v1796885877/fabwaseem/projects/xhe9vnhpp4jwrkbv2eh8.jpg" alt="Cladly website in a browser window" width="100%" /></a>
+<a href="https://cladly.vercel.app"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1000/v1796886542/fabwaseem/projects/lyi9weusbp1ba7xtbehu.jpg" alt="Cladly website in a browser window" width="100%" /></a>
 <h3><a href="https://cladly.vercel.app">Cladly</a></h3>
 <p>A link-in-bio platform with profession-tailored skins, rich content blocks and built-in analytics for views, clicks and CTR.</p>
 <p><sub><code>Next.js</code> <code>Prisma</code> <code>SaaS</code></sub><br /><sub><a href="https://cladly.vercel.app">Website</a></sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://vidyoza.vercel.app"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1000/v1796885898/fabwaseem/projects/lhb2eyi0dwux7s8e2emp.jpg" alt="Vidyoza website in a browser window" width="100%" /></a>
+<a href="https://vidyoza.vercel.app"><img src="https://res.cloudinary.com/wasicloudinary/image/upload/f_auto,q_auto,c_limit,w_1000/v1796886554/fabwaseem/projects/lugms5vvsrg4k5hsbryp.jpg" alt="Vidyoza website in a browser window" width="100%" /></a>
 <h3><a href="https://vidyoza.vercel.app">Vidyoza</a></h3>
 <p>Save videos from YouTube, TikTok, Instagram, X and Facebook from 4K down to 144p, or extract the audio, with live progress.</p>
 <p><sub><code>Next.js</code> <code>NestJS</code></sub><br /><sub><a href="https://vidyoza.vercel.app">Website</a></sub></p>
